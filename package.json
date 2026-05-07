@@ -1,0 +1,15 @@
+{
+  "name": "fortune-divination",
+  "version": "0.1.0",
+  "description": "Self-contained narrow divination skill for gua-based question analysis.",
+  "type": "module",
+  "scripts": {
+    "test": "npm run verify",
+    "verify": "node scripts/verify.mjs",
+    "coin-cast": "node scripts/coin-cast.mjs"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "dependencies": {
+    "lunar-javascript": "^1.7.7"
+  }
+}

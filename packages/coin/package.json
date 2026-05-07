@@ -1,0 +1,10 @@
+{
+  "name": "@fortune-divination/coin",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Coin-cast primitives for narrow divination skills.",
+  "exports": {
+    "./coin-cast": "./src/coin-cast.mjs"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0"
+}
