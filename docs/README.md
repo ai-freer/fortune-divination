@@ -39,7 +39,7 @@
 - `scripts/liuren-audit.mjs`: deterministic Da Liu Ren chart QA command.
 - `scripts/report-audit.mjs`: deterministic report-card QA command.
 - `scripts/idempotency-check.mjs`: deterministic two-run JSON equality check for chart/report commands.
-- `scripts/product-verify.mjs`: aggregate product QA command that writes `reports/verify/product-summary.json`.
+- `scripts/product-verify.mjs`: aggregate product QA command that writes `.tmp/verify/product-summary.json`.
 - `scripts/liuyao-chart.mjs` / `scripts/liuyao-chart.py`: Phase 1A Liuyao Najia JSON chart wrapper backed by `najia`.
 - `scripts/liuren-chart.mjs` / `scripts/liuren-chart.py`: Phase 2 Da Liu Ren JSON chart wrapper backed by `kinliuren`.
 - `scripts/qimen-chart.mjs`: Phase 1B Qimen Dunjia JSON chart wrapper backed by vendored `qfdk/qimen` core.
@@ -66,10 +66,10 @@ npm run product-verify
 npm run golden-verify
 npm run evidence-audit -- --file examples/evidence-card.sample.json
 npm run source-audit
-npm run liuyao-audit -- --file reports/verify/liuyao-chart.sample.json
-npm run liuren-audit -- --file reports/verify/liuren-chart.sample.json
-npm run report-audit -- --file reports/verify/qimen-report.sample.json
-npm run report-audit -- --file reports/verify/liuren-report.sample.json
+npm run liuyao-audit -- --file .tmp/verify/liuyao-chart.sample.json
+npm run liuren-audit -- --file .tmp/verify/liuren-chart.sample.json
+npm run report-audit -- --file .tmp/verify/qimen-report.sample.json
+npm run report-audit -- --file .tmp/verify/liuren-report.sample.json
 npm run idempotency-check -- -- node scripts/qimen-chart.mjs --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai
 ```
 

@@ -24,7 +24,7 @@ function runJson(label, command, args) {
   return JSON.parse(result.stdout.slice(jsonStart));
 }
 
-mkdirSync('reports/verify', { recursive: true });
+mkdirSync('.tmp/verify', { recursive: true });
 
 const cast = randomHexagramCast();
 assert(cast.method === 'three_coin', 'expected three_coin method');
@@ -54,7 +54,7 @@ const liuyaoChart = runJson('liuyao chart sample', process.execPath, [
   '--date', '2026-05-07 12:00',
   '--question', '示例问事'
 ]);
-writeFileSync('reports/verify/liuyao-chart.sample.json', `${JSON.stringify(liuyaoChart, null, 2)}\n`);
+writeFileSync('.tmp/verify/liuyao-chart.sample.json', `${JSON.stringify(liuyaoChart, null, 2)}\n`);
 
 run('qimen chart sample', process.execPath, [
   'scripts/qimen-chart.mjs',
@@ -152,7 +152,7 @@ const liurenChart = runJson('liuren chart sample', process.execPath, [
 ]);
 assert(liurenChart.guirenComparison?.schemaVersion === 'fortune-divination.liuren.guiren-comparison.v1', 'liuren guiren comparison missing');
 assert(liurenChart.guirenComparison?.variants?.length === 2, 'liuren guiren comparison must include two variants');
-writeFileSync('reports/verify/liuren-chart.sample.json', `${JSON.stringify(liurenChart, null, 2)}\n`);
+writeFileSync('.tmp/verify/liuren-chart.sample.json', `${JSON.stringify(liurenChart, null, 2)}\n`);
 
 const liurenClassicChart = runJson('liuren classic direct chart sample', process.execPath, [
   'scripts/liuren-chart.mjs',
@@ -166,7 +166,7 @@ const liurenClassicChart = runJson('liuren classic direct chart sample', process
   '--question', '贼克外部盘例'
 ]);
 assert(liurenClassicChart.guirenComparison?.schemaVersion === 'fortune-divination.liuren.guiren-comparison.v1', 'classic liuren guiren comparison missing');
-writeFileSync('reports/verify/liuren-classic-chart.sample.json', `${JSON.stringify(liurenClassicChart, null, 2)}\n`);
+writeFileSync('.tmp/verify/liuren-classic-chart.sample.json', `${JSON.stringify(liurenClassicChart, null, 2)}\n`);
 
 const liuyaoReport = runJson('liuyao report sample', process.execPath, [
   'scripts/divination-report.mjs',
@@ -176,7 +176,7 @@ const liuyaoReport = runJson('liuyao report sample', process.execPath, [
   '--topic', 'career',
   '--question', '示例问事'
 ]);
-writeFileSync('reports/verify/liuyao-report.sample.json', `${JSON.stringify(liuyaoReport, null, 2)}\n`);
+writeFileSync('.tmp/verify/liuyao-report.sample.json', `${JSON.stringify(liuyaoReport, null, 2)}\n`);
 
 const qimenReport = runJson('qimen report sample', process.execPath, [
   'scripts/divination-report.mjs',
@@ -196,7 +196,7 @@ const qimenReport = runJson('qimen report sample', process.execPath, [
   '--include-kinqimen-ts',
   '--include-yinpan-chengming'
 ]);
-writeFileSync('reports/verify/qimen-report.sample.json', `${JSON.stringify(qimenReport, null, 2)}\n`);
+writeFileSync('.tmp/verify/qimen-report.sample.json', `${JSON.stringify(qimenReport, null, 2)}\n`);
 
 const liurenReport = runJson('liuren report sample', process.execPath, [
   'scripts/divination-report.mjs',
@@ -208,7 +208,7 @@ const liurenReport = runJson('liuren report sample', process.execPath, [
   '--topic', 'career',
   '--question', '示例问事'
 ]);
-writeFileSync('reports/verify/liuren-report.sample.json', `${JSON.stringify(liurenReport, null, 2)}\n`);
+writeFileSync('.tmp/verify/liuren-report.sample.json', `${JSON.stringify(liurenReport, null, 2)}\n`);
 
 const liurenClassicReport = runJson('liuren classic report sample', process.execPath, [
   'scripts/divination-report.mjs',
@@ -222,41 +222,41 @@ const liurenClassicReport = runJson('liuren classic report sample', process.exec
   '--topic', 'classic',
   '--question', '贼克外部盘例'
 ]);
-writeFileSync('reports/verify/liuren-classic-report.sample.json', `${JSON.stringify(liurenClassicReport, null, 2)}\n`);
+writeFileSync('.tmp/verify/liuren-classic-report.sample.json', `${JSON.stringify(liurenClassicReport, null, 2)}\n`);
 
 run('liuyao report audit sample', process.execPath, [
   'scripts/report-audit.mjs',
-  '--file', 'reports/verify/liuyao-report.sample.json'
+  '--file', '.tmp/verify/liuyao-report.sample.json'
 ]);
 
 run('liuyao chart audit sample', process.execPath, [
   'scripts/liuyao-audit.mjs',
-  '--file', 'reports/verify/liuyao-chart.sample.json'
+  '--file', '.tmp/verify/liuyao-chart.sample.json'
 ]);
 
 run('liuren report audit sample', process.execPath, [
   'scripts/report-audit.mjs',
-  '--file', 'reports/verify/liuren-report.sample.json'
+  '--file', '.tmp/verify/liuren-report.sample.json'
 ]);
 
 run('liuren chart audit sample', process.execPath, [
   'scripts/liuren-audit.mjs',
-  '--file', 'reports/verify/liuren-chart.sample.json'
+  '--file', '.tmp/verify/liuren-chart.sample.json'
 ]);
 
 run('liuren classic chart audit sample', process.execPath, [
   'scripts/liuren-audit.mjs',
-  '--file', 'reports/verify/liuren-classic-chart.sample.json'
+  '--file', '.tmp/verify/liuren-classic-chart.sample.json'
 ]);
 
 run('liuren classic report audit sample', process.execPath, [
   'scripts/report-audit.mjs',
-  '--file', 'reports/verify/liuren-classic-report.sample.json'
+  '--file', '.tmp/verify/liuren-classic-report.sample.json'
 ]);
 
 run('qimen report audit sample', process.execPath, [
   'scripts/report-audit.mjs',
-  '--file', 'reports/verify/qimen-report.sample.json'
+  '--file', '.tmp/verify/qimen-report.sample.json'
 ]);
 
 run('liuyao idempotency sample', process.execPath, [

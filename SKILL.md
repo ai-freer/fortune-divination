@@ -21,8 +21,8 @@ description: 狭义算卦问事 Skill，区分算卦与算命，面向六爻纳�
 ```bash
 npm run coin-cast
 npm run evidence-audit -- --file examples/evidence-card.sample.json
-npm run liuyao-audit -- --file reports/verify/liuyao-chart.sample.json
-npm run liuren-audit -- --file reports/verify/liuren-chart.sample.json
+npm run liuyao-audit -- --file .tmp/verify/liuyao-chart.sample.json
+npm run liuren-audit -- --file .tmp/verify/liuren-chart.sample.json
 npm run liuyao-chart -- --lines 7,8,7,8,9,6 --date "2026-05-07 12:00" --question "示例问事"
 npm run liuren-chart -- --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --question "示例问事"
 npm run qimen-chart -- --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai

@@ -15,7 +15,7 @@ function parseArgs(argv) {
 }
 
 function usage() {
-  return 'Usage: node scripts/liuyao-audit.mjs --file reports/verify/liuyao-chart.sample.json';
+  return 'Usage: node scripts/liuyao-audit.mjs --file .tmp/verify/liuyao-chart.sample.json';
 }
 
 try {

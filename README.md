@@ -259,10 +259,10 @@ npm run verify
 
 ```bash
 npm run evidence-audit -- --file examples/evidence-card.sample.json
-npm run liuyao-audit -- --file reports/verify/liuyao-chart.sample.json
-npm run liuren-audit -- --file reports/verify/liuren-chart.sample.json
-npm run report-audit -- --file reports/verify/qimen-report.sample.json
-npm run report-audit -- --file reports/verify/liuren-report.sample.json
+npm run liuyao-audit -- --file .tmp/verify/liuyao-chart.sample.json
+npm run liuren-audit -- --file .tmp/verify/liuren-chart.sample.json
+npm run report-audit -- --file .tmp/verify/qimen-report.sample.json
+npm run report-audit -- --file .tmp/verify/liuren-report.sample.json
 npm run idempotency-check -- -- node scripts/qimen-chart.mjs --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai
 ```
 
@@ -272,7 +272,7 @@ Golden fixtures：
 npm run golden-verify
 ```
 
-`npm run verify` 会在 `reports/verify/` 生成本地验证报告样例。`reports/` 已被忽略，不会进入远程仓库。
+`npm run verify` 会在 `.tmp/verify/` 生成本地验证报告样例。`reports/` 已被忽略，不会进入远程仓库。
 
 ---
 

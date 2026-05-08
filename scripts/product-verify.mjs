@@ -32,7 +32,7 @@ const summary = {
   steps,
 };
 
-mkdirSync('reports/verify', { recursive: true });
-writeFileSync('reports/verify/product-summary.json', `${JSON.stringify(summary, null, 2)}\n`);
+mkdirSync('.tmp/verify', { recursive: true });
+writeFileSync('.tmp/verify/product-summary.json', `${JSON.stringify(summary, null, 2)}\n`);
 process.stdout.write(`${JSON.stringify(summary, null, 2)}\n`);
 if (!summary.ok) process.exitCode = 1;

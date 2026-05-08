@@ -15,7 +15,7 @@ function parseArgs(argv) {
 }
 
 function usage() {
-  return 'Usage: node scripts/liuren-audit.mjs --file reports/verify/liuren-chart.sample.json';
+  return 'Usage: node scripts/liuren-audit.mjs --file .tmp/verify/liuren-chart.sample.json';
 }
 
 try {

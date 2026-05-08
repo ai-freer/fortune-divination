@@ -129,7 +129,7 @@ Phase 2 完整产品应满足：
 
 - [x] 建立 `npm run product-verify`。
 - [x] 汇总 chart audit、report audit、source audit、golden、idempotency。
-- [x] 输出本地 QA 报告到 `reports/verify/product-summary.json`。
+- [x] 输出本地 QA 报告到 `.tmp/verify/product-summary.json`。
 
 验收：
 

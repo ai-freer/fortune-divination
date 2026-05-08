@@ -46,7 +46,7 @@
 ### Do
 
 - Added `scripts/report-audit.mjs`.
-- Updated `scripts/verify.mjs` to write sample reports under `reports/verify/` and audit them.
+- Updated `scripts/verify.mjs` to write sample reports under `.tmp/verify/` and audit them.
 - Updated `package.json` and `README.md`.
 
 ### Check
@@ -706,7 +706,7 @@ NODE
 
 - Added `packages/liuyao/src/chart-audit.mjs`.
 - Added `scripts/liuyao-audit.mjs`.
-- Updated `scripts/verify.mjs` to write `reports/verify/liuyao-chart.sample.json` and audit it.
+- Updated `scripts/verify.mjs` to write `.tmp/verify/liuyao-chart.sample.json` and audit it.
 - Marked the Phase 1A `packages/liuyao` milestone complete.
 
 ### Check
@@ -807,7 +807,7 @@ NODE
 - Added two 子时 day-boundary golden cases; pending rerun.
 - Full `npm run golden-verify` passed 40 cases after 子时 boundary expansion.
 - Full `npm run product-verify` passed.
-- `npm run product-verify` passed and wrote `reports/verify/product-summary.json`.
+- `npm run product-verify` passed and wrote `.tmp/verify/product-summary.json`.
 - Unified report schema focused audits passed for Liuyao, Qimen, and Da Liu Ren.
 - Focused Da Liu Ren chart/report audits passed after adding `guirenComparison`; sample comparisons correctly expose classic/grouped heaven-general conflicts.
 - Full `npm run verify` passed 43 checks after `guirenComparison`.
