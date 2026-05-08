@@ -2,8 +2,7 @@ node_modules/
 .DS_Store
 
 # Private reports generated during divination work.
-reports/*
-!reports/.gitignore
+reports/
 
 # Local-only development references copied or symlinked from fortune-skill.
 references/fortune-skill-reference/
