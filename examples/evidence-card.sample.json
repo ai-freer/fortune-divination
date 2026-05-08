@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "fortune-divination.evidence-card.v1",
+  "system": "liuyao-najia",
+  "question": {
+    "text": "这个合作项目是否适合继续推进？",
+    "topic": "career",
+    "askedAt": "2026-05-07T12:00:00+08:00",
+    "timezone": "Asia/Shanghai"
+  },
+  "sourceCharts": [
+    {
+      "system": "liuyao-najia",
+      "schemaVersion": "fortune-divination.liuyao.v1",
+      "fieldPath": "$.hexagrams.primary"
+    }
+  ],
+  "judgments": [
+    {
+      "id": "judgment-1",
+      "topic": "合作推进",
+      "summary": "当前只能给出示例判断，正式结论必须等待排盘脚本输出后再生成。",
+      "evidenceNodes": [
+        {
+          "id": "ev-1",
+          "system": "input",
+          "layer": "input",
+          "fieldPath": "$.question.text",
+          "polarity": "neutral",
+          "weight": 0,
+          "reason": "示例卡片仅验证 Evidence Schema，不代表真实卦象判断。"
+        }
+      ],
+      "counterEvidence": [
+        {
+          "id": "counter-1",
+          "reason": "尚未接入六爻纳甲排盘结果。",
+          "impact": "不得输出正式吉凶、应期或行动结论。"
+        }
+      ],
+      "confidenceBreakdown": {
+        "score": 0.1,
+        "factors": [
+          {
+            "name": "排盘可靠度",
+            "score": 0,
+            "reason": "示例没有真实排盘。"
+          },
+          {
+            "name": "证据覆盖度",
+            "score": 0.2,
+            "reason": "仅覆盖输入层证据。"
+          }
+        ]
+      },
+      "riskBoundary": "该示例仅用于工程质检，不用于现实决策。"
+    }
+  ]
+}

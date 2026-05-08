@@ -1,0 +1,637 @@
+{
+  "schemaVersion": "fortune-divination.golden-manifest.v1",
+  "cases": [
+    {
+      "id": "liuyao-sample-career-20260507",
+      "system": "liuyao-najia",
+      "status": "active",
+      "command": "npm run divination-report -- --system liuyao --lines 7,8,7,8,9,6 --date \"2026-05-07 12:00\" --topic career --question \"示例问事\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == liuyao-najia",
+        "$.confidenceBreakdown.score >= 0.1"
+      ]
+    },
+    {
+      "id": "qimen-sample-career-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.methodComparison contains zhuanpan-shijia-qfdk",
+        "$.calculatedMethodVariants contains 时家转盘"
+      ]
+    },
+    {
+      "id": "qimen-rijia-sample-career-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --qimen-method rijia --compare-methods",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.calculatedMethodVariants contains 日家转盘"
+      ]
+    },
+    {
+      "id": "liuyao-static-qian-general-20260115",
+      "system": "liuyao-najia",
+      "status": "active",
+      "command": "npm run divination-report -- --system liuyao --lines 7,7,7,7,7,7 --date \"2026-01-15 09:00\" --topic general --question \"静卦样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == liuyao-najia",
+        "$.keyEvidence contains 动爻 无",
+        "$.keyEvidence contains 结构标签",
+        "$.keyEvidence contains static"
+      ]
+    },
+    {
+      "id": "liuyao-liuchong-zhen-general-20260115",
+      "system": "liuyao-najia",
+      "status": "active",
+      "command": "npm run divination-report -- --system liuyao --lines 7,8,8,7,8,8 --date \"2026-01-15 09:00\" --topic general --question \"六冲样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == liuyao-najia",
+        "$.keyEvidence contains 震为雷",
+        "$.keyEvidence contains 六冲",
+        "$.keyEvidence contains 空亡爻 4"
+      ]
+    },
+    {
+      "id": "liuyao-single-moving-yongshen-empty-20260115",
+      "system": "liuyao-najia",
+      "status": "active",
+      "command": "npm run divination-report -- --system liuyao --lines 9,7,7,7,7,7 --date \"2026-01-15 09:00\" --topic career --question \"单动用神空亡样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == liuyao-najia",
+        "$.chartFacts.structuralTags.movingPattern == single_moving",
+        "$.chartFacts.structuralTags.yongshenEmpty == true",
+        "$.keyEvidence contains 空亡爻 4"
+      ]
+    },
+    {
+      "id": "liuyao-liuhe-tai-20260115",
+      "system": "liuyao-najia",
+      "status": "active",
+      "command": "npm run divination-report -- --system liuyao --lines 7,7,7,8,8,8 --date \"2026-01-15 09:00\" --topic career --question \"六合样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == liuyao-najia",
+        "$.keyEvidence contains 地天泰",
+        "$.chartFacts.structuralTags.primaryType == 六合",
+        "$.chartFacts.structuralTags.shiYingBranchRelation.text contains 相合"
+      ]
+    },
+    {
+      "id": "liuyao-youhun-jin-20260115",
+      "system": "liuyao-najia",
+      "status": "active",
+      "command": "npm run divination-report -- --system liuyao --lines 8,8,8,7,8,7 --date \"2026-01-15 09:00\" --topic career --question \"游魂样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == liuyao-najia",
+        "$.keyEvidence contains 火地晋",
+        "$.chartFacts.structuralTags.primaryType == 游魂",
+        "$.chartFacts.structuralTags.isWanderingSoul == true"
+      ]
+    },
+    {
+      "id": "liuyao-guihun-dayou-20260115",
+      "system": "liuyao-najia",
+      "status": "active",
+      "command": "npm run divination-report -- --system liuyao --lines 7,7,7,7,8,7 --date \"2026-01-15 09:00\" --topic career --question \"归魂样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == liuyao-najia",
+        "$.keyEvidence contains 火天大有",
+        "$.chartFacts.structuralTags.primaryType == 归魂",
+        "$.chartFacts.structuralTags.isReturningSoul == true"
+      ]
+    },
+    {
+      "id": "qimen-wealth-compare-20260115",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-01-15 --hour 9 --minute 0 --timezone Asia/Shanghai --topic wealth --compare-methods",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.calculatedMethodVariants contains 年家转盘"
+      ]
+    },
+    {
+      "id": "qimen-yuejia-compare-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.methodComparison contains 月家转盘(qfdk)",
+        "$.calculatedMethodVariants contains 月家转盘",
+        "$.calculatedMethodVariants contains 阴遁7局"
+      ]
+    },
+    {
+      "id": "qimen-kinqimen-classic-compare-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods --include-kinqimen",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.externalMethodVariants contains 转盘拆补法(kinqimen)",
+        "$.externalMethodVariants contains 刻家奇门置闰法(kinqimen)",
+        "$.externalMethodVariants contains 金函玉镜日家奇门(kinqimen)"
+      ]
+    },
+    {
+      "id": "qimen-mingfa-feipan-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods --include-mingfa",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.methodComparison contains 飞盘奇门鸣法(qimen-mingfa)",
+        "$.externalMethodVariants contains 飞盘奇门鸣法(qimen-mingfa)",
+        "$.externalMethodVariants contains 阳遁4局"
+      ]
+    },
+    {
+      "id": "qimen-taobi-maoshan-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods --include-taobi",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.methodComparison contains 转盘茅山法(taobi)",
+        "$.externalMethodVariants contains 转盘茅山法(taobi)",
+        "$.externalMethodVariants contains 阳遁4局"
+      ]
+    },
+    {
+      "id": "qimen-yhjs-family-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods --include-yhjs",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.methodComparison contains 时日月年分家核参(@yhjs/dunjia)",
+        "$.externalMethodVariants contains 月家奇门(@yhjs/dunjia)",
+        "$.externalMethodVariants contains 分家奇门(@yhjs/dunjia)"
+      ]
+    },
+    {
+      "id": "qimen-3meta-shijia-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods --include-3meta",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.methodComparison contains 时家转盘核参(3meta)",
+        "$.externalMethodVariants contains 时家转盘核参(3meta)",
+        "$.externalMethodVariants contains 阳遁4局"
+      ]
+    },
+    {
+      "id": "qimen-dunjia-chaibu-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods --include-qimen-dunjia",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.methodComparison contains 转盘拆补核参(qimen-dunjia)",
+        "$.externalMethodVariants contains 转盘拆补核参(qimen-dunjia)",
+        "$.externalMethodVariants contains 阳遁4局"
+      ]
+    },
+    {
+      "id": "qimen-kinqimen-ts-chaibu-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods --include-kinqimen-ts",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.methodComparison contains 转盘拆补核参(kinqimen-ts)",
+        "$.externalMethodVariants contains 转盘拆补核参(kinqimen-ts)",
+        "$.externalMethodVariants contains 阳四局上"
+      ]
+    },
+    {
+      "id": "qimen-yinpan-chengming-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods --include-yinpan-chengming",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.methodComparison contains 阴盘遁甲核参(澄明算法移植)",
+        "$.externalMethodVariants contains 阴盘遁甲核参(澄明算法移植)",
+        "$.externalMethodVariants contains 阳遁4局"
+      ]
+    },
+    {
+      "id": "qimen-yinpan-chengming-xiazhi-yindun-20260622",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run qimen-yinpan-chengming-chart -- --solar 2026-06-22 --hour 12 --minute 0 --timezone Asia/Shanghai",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.qimen.yinpan-chengming.v1",
+        "$.system == qimen-dunjia",
+        "$.time.prevSolarTerm == 夏至",
+        "$.global.ju == 阴遁1局",
+        "$.palaces contains 门迫"
+      ]
+    },
+    {
+      "id": "qimen-yinpan-chengming-dongzhi-yangdun-20261222",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run qimen-yinpan-chengming-chart -- --solar 2026-12-22 --hour 12 --minute 0 --timezone Asia/Shanghai",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.qimen.yinpan-chengming.v1",
+        "$.system == qimen-dunjia",
+        "$.time.prevSolarTerm == 冬至",
+        "$.global.ju == 阳遁4局",
+        "$.global.zhifu.star == 天禽星"
+      ]
+    },
+    {
+      "id": "qimen-yinpan-chengming-minute-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run qimen-yinpan-chengming-chart -- --solar 2026-05-07 --hour 12 --minute 30 --timezone Asia/Shanghai --type min",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.qimen.yinpan-chengming.v1",
+        "$.system == qimen-dunjia",
+        "$.time.type == min",
+        "$.global.ju == 阳遁5局",
+        "$.global.keyGanzhi == 癸酉"
+      ]
+    },
+    {
+      "id": "qimen-all-engine-consensus-20260507",
+      "system": "qimen-dunjia",
+      "status": "active",
+      "command": "npm run divination-report -- --system qimen --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --compare-methods --include-kinqimen --include-mingfa --include-taobi --include-yhjs --include-3meta --include-qimen-dunjia --include-kinqimen-ts --include-yinpan-chengming",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == qimen-dunjia",
+        "$.methodConsensus.schemaVersion == fortune-divination.qimen.method-consensus.v1",
+        "$.methodConsensus.variantCount >= 20",
+        "$.methodConsensus.conflictCount >= 1",
+        "$.methodConsensus.shortConflictSummary contains yinyang",
+        "$.confidenceBreakdown.score <= 0.7",
+        "$.confidenceBreakdown.factors contains 合参一致性"
+      ]
+    },
+    {
+      "id": "liuren-sample-career-20260507",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run divination-report -- --system liuren --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --topic career --question \"示例问事\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.report-card.v1",
+        "$.system == da-liu-ren",
+        "$.keyEvidence contains 三传",
+        "$.keyEvidence contains 四课",
+        "$.keyEvidence contains 贵人",
+        "$.ruleConsensus.ok == true",
+        "$.guirenComparison.schemaVersion == fortune-divination.liuren.guiren-comparison.v1",
+        "$.guirenComparison.variants contains classic",
+        "$.guirenComparison.variants contains grouped",
+        "$.confidenceBreakdown.score >= 0.1"
+      ]
+    },
+    {
+      "id": "liuren-zeike-20260101",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-01-01 --hour 0 --minute 0 --timezone Asia/Shanghai --topic classic --question \"贼克样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.guirenComparison.schemaVersion == fortune-divination.liuren.guiren-comparison.v1",
+        "$.chart.patterns contains 賊尅",
+        "$.chart.patterns contains 重審"
+      ]
+    },
+    {
+      "id": "liuren-fuyin-20260101",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-01-01 --hour 4 --minute 0 --timezone Asia/Shanghai --topic classic --question \"伏吟样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 伏吟",
+        "$.chart.patterns contains 自任"
+      ]
+    },
+    {
+      "id": "liuren-yaoke-20260101",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-01-01 --hour 8 --minute 0 --timezone Asia/Shanghai --topic classic --question \"遥克样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 遙尅"
+      ]
+    },
+    {
+      "id": "liuren-shehai-20260101",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-01-01 --hour 12 --minute 0 --timezone Asia/Shanghai --topic classic --question \"涉害样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 涉害"
+      ]
+    },
+    {
+      "id": "liuren-biyong-20260101",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-01-01 --hour 14 --minute 0 --timezone Asia/Shanghai --topic classic --question \"比用样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 比用",
+        "$.chart.patterns contains 知一"
+      ]
+    },
+    {
+      "id": "liuren-fanyin-20260101",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-01-01 --hour 16 --minute 0 --timezone Asia/Shanghai --topic classic --question \"返吟样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 返吟",
+        "$.chart.patterns contains 無依"
+      ]
+    },
+    {
+      "id": "liuren-maoxing-20260104",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-01-04 --hour 20 --minute 0 --timezone Asia/Shanghai --topic classic --question \"昴星样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 昴星",
+        "$.chart.patterns contains 虎視"
+      ]
+    },
+    {
+      "id": "liuren-bieze-20260115",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-01-15 --hour 14 --minute 0 --timezone Asia/Shanghai --topic classic --question \"别责样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 別責",
+        "$.chart.patterns contains 斬關"
+      ]
+    },
+    {
+      "id": "liuren-bazhuan-20260209",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-02-09 --hour 6 --minute 0 --timezone Asia/Shanghai --topic classic --question \"八专样例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 八專",
+        "$.chart.patterns contains 帷簿"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-zeike-bingxu",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 子 --day-ganzhi 丙戌 --hour-branch 酉 --source-case \"玄霖易学九宗门：丙戌日子将酉时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"贼克外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.method.monthGeneralRule == month-general-direct",
+        "$.time.inputMode == resolved-classic-case",
+        "$.time.sourceCase contains 丙戌日子将酉时",
+        "$.ruleConsensus.ok == true",
+        "$.chart.patterns contains 賊尅",
+        "$.chart.patterns contains 重審"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-zeike-yuanshou-dingchou",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 亥 --day-ganzhi 丁丑 --hour-branch 卯 --source-case \"玄霖易学九宗门：丁丑日亥将卯时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"元首外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.ruleConsensus.ok == true",
+        "$.guirenComparison.ok == true",
+        "$.chart.patterns contains 賊尅",
+        "$.chart.patterns contains 元首"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-biyong-renchen",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 辰 --day-ganzhi 壬辰 --hour-branch 巳 --source-case \"玄霖易学九宗门：八月壬辰日辰将巳时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"比用外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.ruleConsensus.ok == true",
+        "$.chart.patterns contains 比用",
+        "$.chart.patterns contains 知一"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-biyong-yinday-xinsi",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 寅 --day-ganzhi 辛巳 --hour-branch 戌 --source-case \"玄霖易学九宗门：十月辛巳日寅将戌时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"阴日比用外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.ruleConsensus.ok == true",
+        "$.guirenComparison.schemaVersion == fortune-divination.liuren.guiren-comparison.v1",
+        "$.chart.patterns contains 比用",
+        "$.chart.patterns contains 知一"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-yaoke-renchen",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 申 --day-ganzhi 壬辰 --hour-branch 巳 --source-case \"玄霖易学九宗门：壬辰日申将巳时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"遥克外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.ruleConsensus.ok == true",
+        "$.chart.patterns contains 遙尅",
+        "$.chart.patterns contains 蒿矢"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-yaoke-tanshe-gengxu",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 亥 --day-ganzhi 庚戌 --hour-branch 申 --source-case \"玄霖易学九宗门：庚戌日亥将申时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"弹射外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 遙尅",
+        "$.chart.patterns contains 彈射"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-maoxing-wushen",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 辰 --day-ganzhi 戊申 --hour-branch 卯 --source-case \"玄霖易学九宗门：戊申日辰将卯时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"昴星外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 昴星",
+        "$.chart.patterns contains 虎視"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-bieze-bingchen",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 午 --day-ganzhi 丙辰 --hour-branch 巳 --source-case \"玄霖易学九宗门：丙辰日午将巳时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"别责外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 別責"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-bieze-yinday-xinyou",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 辰 --day-ganzhi 辛酉 --hour-branch 巳 --source-case \"玄霖易学九宗门：辛酉日辰将巳时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"阴日别责外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.ruleConsensus.ok == true",
+        "$.guirenComparison.schemaVersion == fortune-divination.liuren.guiren-comparison.v1",
+        "$.chart.patterns contains 別責",
+        "$.chart.patterns contains 不備"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-bazhuan-jiayin",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 寅 --day-ganzhi 甲寅 --hour-branch 巳 --source-case \"玄霖易学九宗门：甲寅日寅将巳时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"八专外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 八專"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-fuyin-yichou",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 子 --day-ganzhi 乙丑 --hour-branch 子 --source-case \"玄霖易学九宗门：乙丑日子将子时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"伏吟外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 伏吟"
+      ]
+    },
+    {
+      "id": "liuren-source-xuanlin-fanyin-bingxu",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --month-general 申 --day-ganzhi 丙戌 --hour-branch 寅 --source-case \"玄霖易学九宗门：反吟口径丙戌日申将寅时\" --source-id xuanlin-nine-methods --source-card references/liuren/sources/xuanlin-nine-methods.md --topic classic --question \"反吟外部盘例\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.chart.patterns contains 返吟"
+      ]
+    },
+    {
+      "id": "liuren-day-boundary-default-zi-20260101",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-01-01 --hour 23 --minute 0 --timezone Asia/Shanghai --topic boundary --question \"子时默认口径\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.method.dayBoundaryRule == lunar-default",
+        "$.time.dayGanzhi == 乙亥",
+        "$.ruleConsensus.ok == true"
+      ]
+    },
+    {
+      "id": "liuren-month-general-prev-qi-20260507",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --month-general-rule prev-qi --topic boundary --question \"月将prev-qi口径\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.method.monthGeneralRule == prev-qi",
+        "$.time.solarTerm == 穀雨",
+        "$.time.monthGeneral == 酉",
+        "$.ruleConsensus.ok == true"
+      ]
+    },
+    {
+      "id": "liuren-month-general-canonical-qi-20260507",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-05-07 --hour 12 --minute 0 --timezone Asia/Shanghai --month-general-rule canonical-qi --topic boundary --question \"月将canonical-qi口径\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.method.monthGeneralRule == canonical-qi",
+        "$.time.solarTerm == 穀雨",
+        "$.time.monthGeneral == 酉",
+        "$.ruleConsensus.ok == true"
+      ]
+    },
+    {
+      "id": "liuren-day-boundary-late-zi-20260101",
+      "system": "da-liu-ren",
+      "status": "active",
+      "command": "npm run liuren-chart -- --solar 2026-01-01 --hour 23 --minute 0 --timezone Asia/Shanghai --day-boundary late-zi-next-day --topic boundary --question \"子时跨日口径\"",
+      "assertions": [
+        "$.schemaVersion == fortune-divination.liuren.v1",
+        "$.system == da-liu-ren",
+        "$.method.dayBoundaryRule == late-zi-next-day",
+        "$.time.dayGanzhi == 丙子",
+        "$.ruleConsensus.ok == true"
+      ]
+    }
+  ],
+  "expansionTargets": [
+    "六爻静卦、单动、多动、六冲、六合、游魂、归魂",
+    "奇门阴遁、阳遁、节气边界、值符值使变化、空亡、马星",
+    "奇门拆补、置闰、茅山、飞盘、日家、刻家、阴盘的独立盘例",
+    "大六壬月将换将、昼夜贵人、子时跨日和更多典籍盘例"
+  ]
+}

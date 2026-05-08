@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "fortune-divination.liuren.source-cases.v1",
+  "sourceId": "xuanlin-nine-methods",
+  "sourceCard": "references/liuren/sources/xuanlin-nine-methods.md",
+  "cases": [
+    {
+      "id": "xuanlin-shehai-jiaxu-pending",
+      "sourceCase": "玄霖易学九宗门：涉害候选甲戌日辰将寅时",
+      "input": { "monthGeneral": "辰", "dayGanzhi": "甲戌", "hourBranch": "寅" },
+      "expected": { "category": "涉害" },
+      "observed": { "category": "賊尅", "nameContains": "重審" },
+      "status": "pending",
+      "reviewNote": "Source family and kinliuren/daliuren-lib rule-consensus output differ; keep out of golden until a second classical source or manual rule audit resolves it."
+    },
+    {
+      "id": "xuanlin-bazhuan-yin-day-dingwei-pending",
+      "sourceCase": "玄霖易学九宗门：阴日八专候选丁未日巳将寅时",
+      "input": { "monthGeneral": "巳", "dayGanzhi": "丁未", "hourBranch": "寅" },
+      "expected": { "category": "八專" },
+      "observed": { "category": "遙尅", "nameContains": "蒿矢" },
+      "status": "pending",
+      "reviewNote": "Current engine output falls into 遥克 branch; needs independent source or local rule-level review before promotion."
+    }
+  ]
+}

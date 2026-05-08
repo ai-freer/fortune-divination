@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "fortune-divination.references.system-index.v1",
+  "system": "liuyao-najia",
+  "sourceCards": [
+    {
+      "id": "liuyao-structural-rules",
+      "path": "references/liuyao/sources/structural-rules.md",
+      "type": "rule-card",
+      "status": "active"
+    }
+  ],
+  "caseSets": [],
+  "registries": []
+}

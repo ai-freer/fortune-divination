@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "fortune-divination.liuren.source-cases.v1",
+  "sourceId": "xuanlin-nine-methods",
+  "sourceCard": "references/liuren/sources/xuanlin-nine-methods.md",
+  "cases": [
+    {
+      "id": "xuanlin-zeike-bingxu",
+      "sourceCase": "玄霖易学九宗门：丙戌日子将酉时",
+      "input": { "monthGeneral": "子", "dayGanzhi": "丙戌", "hourBranch": "酉" },
+      "expected": { "category": "賊尅", "nameContains": "重審" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-zeike-yuanshou-dingchou",
+      "sourceCase": "玄霖易学九宗门：丁丑日亥将卯时",
+      "input": { "monthGeneral": "亥", "dayGanzhi": "丁丑", "hourBranch": "卯" },
+      "expected": { "category": "賊尅", "nameContains": "元首" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-biyong-renchen",
+      "sourceCase": "玄霖易学九宗门：八月壬辰日辰将巳时",
+      "input": { "monthGeneral": "辰", "dayGanzhi": "壬辰", "hourBranch": "巳" },
+      "expected": { "category": "比用", "nameContains": "知一" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-biyong-yinday-xinsi",
+      "sourceCase": "玄霖易学九宗门：十月辛巳日寅将戌时",
+      "input": { "monthGeneral": "寅", "dayGanzhi": "辛巳", "hourBranch": "戌" },
+      "expected": { "category": "比用", "nameContains": "知一" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-yaoke-renchen",
+      "sourceCase": "玄霖易学九宗门：壬辰日申将巳时",
+      "input": { "monthGeneral": "申", "dayGanzhi": "壬辰", "hourBranch": "巳" },
+      "expected": { "category": "遙尅", "nameContains": "蒿矢" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-yaoke-tanshe-gengxu",
+      "sourceCase": "玄霖易学九宗门：庚戌日亥将申时",
+      "input": { "monthGeneral": "亥", "dayGanzhi": "庚戌", "hourBranch": "申" },
+      "expected": { "category": "遙尅", "nameContains": "彈射" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-maoxing-wushen",
+      "sourceCase": "玄霖易学九宗门：戊申日辰将卯时",
+      "input": { "monthGeneral": "辰", "dayGanzhi": "戊申", "hourBranch": "卯" },
+      "expected": { "category": "昴星", "nameContains": "虎視" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-bieze-bingchen",
+      "sourceCase": "玄霖易学九宗门：丙辰日午将巳时",
+      "input": { "monthGeneral": "午", "dayGanzhi": "丙辰", "hourBranch": "巳" },
+      "expected": { "category": "別責" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-bieze-yinday-xinyou",
+      "sourceCase": "玄霖易学九宗门：辛酉日辰将巳时",
+      "input": { "monthGeneral": "辰", "dayGanzhi": "辛酉", "hourBranch": "巳" },
+      "expected": { "category": "別責", "nameContains": "不備" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-bazhuan-jiayin",
+      "sourceCase": "玄霖易学九宗门：甲寅日寅将巳时",
+      "input": { "monthGeneral": "寅", "dayGanzhi": "甲寅", "hourBranch": "巳" },
+      "expected": { "category": "八專" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-fuyin-yichou",
+      "sourceCase": "玄霖易学九宗门：乙丑日子将子时",
+      "input": { "monthGeneral": "子", "dayGanzhi": "乙丑", "hourBranch": "子" },
+      "expected": { "category": "伏吟" },
+      "status": "golden"
+    },
+    {
+      "id": "xuanlin-fanyin-bingxu",
+      "sourceCase": "玄霖易学九宗门：反吟口径丙戌日申将寅时",
+      "input": { "monthGeneral": "申", "dayGanzhi": "丙戌", "hourBranch": "寅" },
+      "expected": { "category": "返吟" },
+      "status": "golden"
+    }
+  ]
+}

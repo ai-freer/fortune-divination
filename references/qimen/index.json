@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "fortune-divination.references.system-index.v1",
+  "system": "qimen-dunjia",
+  "sourceCards": [
+    {
+      "id": "qimen-method-profiles",
+      "path": "references/qimen/sources/method-profiles.md",
+      "type": "source-card",
+      "status": "active"
+    },
+    {
+      "id": "qimen-engine-consensus",
+      "path": "references/qimen/sources/engine-consensus.md",
+      "type": "source-card",
+      "status": "active"
+    }
+  ],
+  "caseSets": [],
+  "registries": []
+}

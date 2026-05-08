@@ -5,11 +5,39 @@
   "type": "module",
   "scripts": {
     "test": "npm run verify",
+    "setup:python": "node scripts/setup-python-deps.mjs",
     "verify": "node scripts/verify.mjs",
-    "coin-cast": "node scripts/coin-cast.mjs"
+    "product-verify": "node scripts/product-verify.mjs",
+    "evidence-audit": "node scripts/evidence-audit.mjs",
+    "source-audit": "node scripts/source-audit.mjs",
+    "liuyao-audit": "node scripts/liuyao-audit.mjs",
+    "liuren-audit": "node scripts/liuren-audit.mjs",
+    "report-audit": "node scripts/report-audit.mjs",
+    "idempotency-check": "node scripts/idempotency-check.mjs",
+    "coin-cast": "node scripts/coin-cast.mjs",
+    "liuyao-chart": "node scripts/liuyao-chart.mjs",
+    "liuren-chart": "node scripts/liuren-chart.mjs",
+    "qimen-chart": "node scripts/qimen-chart.mjs",
+    "qimen-mingfa-chart": "node scripts/qimen-mingfa-chart.mjs",
+    "qimen-taobi-chart": "node scripts/qimen-taobi-chart.mjs",
+    "qimen-yhjs-chart": "node scripts/qimen-yhjs-chart.mjs",
+    "qimen-3meta-chart": "node scripts/qimen-3meta-chart.mjs",
+    "qimen-dunjia-chart": "node scripts/qimen-dunjia-chart.mjs",
+    "qimen-kinqimen-ts-chart": "node scripts/qimen-kinqimen-ts-chart.mjs",
+    "qimen-yinpan-chengming-chart": "node scripts/qimen-yinpan-chengming-chart.mjs",
+    "kinqimen-chart": "python3 scripts/kinqimen-chart.py",
+    "divination-report": "node scripts/divination-report.mjs",
+    "golden-verify": "node scripts/golden-verify.mjs"
   },
-  "license": "PolyForm-Noncommercial-1.0.0",
+  "license": "MIT",
   "dependencies": {
-    "lunar-javascript": "^1.7.7"
+    "@yhjs/dunjia": "^1.0.1",
+    "3meta": "^2.5.1",
+    "daliuren-lib": "^0.2.1",
+    "kinqimen": "^0.2.0",
+    "lunar-javascript": "^1.7.7",
+    "qimen-dunjia": "^2.1.0",
+    "qimen-mingfa": "^1.0.28",
+    "taobi": "^0.4.5"
   }
 }

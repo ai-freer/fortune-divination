@@ -6,6 +6,10 @@ Runtime divination references belong here, separated by system:
 - `yijing/`: 易经卦爻辞与基础卦象。
 - `qimen/`: 奇门遁甲，后续阶段再加入。
 
+User-facing operation guides:
+
+- `liuyao/three-coin-cast-guide.md`: 三枚铜钱起卦使用说明，供用户询问如何起卦时读取和转述。
+
 Do not mix birth-chart methodology from the fortune skill into this directory.
 
 ## Local Development Reference

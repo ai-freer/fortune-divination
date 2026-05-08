@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "fortune-divination.references.system-index.v1",
+  "system": "da-liu-ren",
+  "sourceCards": [
+    {
+      "id": "xuanlin-nine-methods",
+      "path": "references/liuren/sources/xuanlin-nine-methods.md",
+      "type": "source-card",
+      "status": "active"
+    },
+    {
+      "id": "month-general-rule",
+      "path": "references/liuren/sources/month-general-rule.md",
+      "type": "rule-card",
+      "status": "active"
+    },
+    {
+      "id": "zeike-method",
+      "path": "references/liuren/sources/zeike-method.md",
+      "type": "rule-card",
+      "status": "active"
+    },
+    {
+      "id": "transmission-method-index",
+      "path": "references/liuren/sources/transmission-method-index.md",
+      "type": "rule-index",
+      "status": "active"
+    }
+  ],
+  "caseSets": [
+    {
+      "id": "xuanlin-nine-methods",
+      "path": "references/liuren/cases/xuanlin-nine-methods.json",
+      "sourceId": "xuanlin-nine-methods",
+      "status": "active"
+    },
+    {
+      "id": "pending-cross-checks",
+      "path": "references/liuren/cases/pending-cross-checks.json",
+      "sourceId": "xuanlin-nine-methods",
+      "status": "pending"
+    }
+  ],
+  "registries": [
+    {
+      "id": "classic-cases",
+      "path": "references/liuren/classic-cases.md",
+      "status": "active"
+    }
+  ]
+}
