@@ -1,7 +1,8 @@
 # Third-Party Notices
 
-This repository is released under the MIT License, except where third-party
-components or referenced materials have their own licenses or rights status.
+This repository is released under the MIT + NO CLAUDE License (MITNC-1.0),
+except where third-party components or referenced materials have their own
+licenses or rights status.
 
 This file is an engineering notice, not legal advice.
 
@@ -47,7 +48,7 @@ This file is an engineering notice, not legal advice.
 
 The `packages/calendar/` helpers were copied from the owner's parallel
 `fortune-skill` project with explicit owner confirmation that the code is
-original work and may be relicensed as MIT in this repository.
+original work and may be relicensed as MITNC-1.0 in this repository.
 
 ## Referenced Projects Not Copied
 
@@ -67,7 +68,7 @@ original work and may be relicensed as MIT in this repository.
 ## Publication Notes
 
 - Project-original code, documentation, scripts, prompts, and skill materials
-  are MIT licensed unless a file says otherwise.
+  are licensed under MITNC-1.0 unless a file says otherwise.
 - Third-party packages retain their own license terms.
 - Projects without a declared license are not copied into this repository.
 - Future vendored code must record upstream URL, version or commit SHA,
