@@ -29,7 +29,7 @@
     "divination-report": "node scripts/divination-report.mjs",
     "golden-verify": "node scripts/golden-verify.mjs"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@yhjs/dunjia": "^1.0.1",
     "3meta": "^2.5.1",

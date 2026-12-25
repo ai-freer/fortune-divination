@@ -2,7 +2,7 @@
 
 Fortune Divination 是一个面向 agent 的“狭义算卦 / 问事”Skill。它服务于具体问题的起卦、排盘、证据抽取、反证检查、置信度边界和结构化报告生成；不负责八字、紫微、本命盘、大运流年等“算命 / 看盘”任务。
 
-本仓库按 MIT License 发布。第三方依赖、vendored 代码和算法移植说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+本仓库按 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 发布（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）。许可证全文见仓库根目录 [LICENSE](LICENSE)，亦可对照 [MITNC v1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)。第三方依赖、vendored 代码和算法移植说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 > 隐私说明：用户本地生成的问事报告默认放在 `reports/`，该目录已被 `.gitignore` 忽略。README、示例和验证命令中的日期、问题和盘例均为演示数据，不对应真实个案。
 

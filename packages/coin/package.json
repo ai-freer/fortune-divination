@@ -6,5 +6,5 @@
   "exports": {
     "./coin-cast": "./src/coin-cast.mjs"
   },
-  "license": "MIT"
+  "license": "SEE LICENSE IN LICENSE"
 }
